@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NextGen Leaders Summit - College Event</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+}
+
+header{
+    background:#0a3d62;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+section{
+    padding:40px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+h2{
+    color:#0a3d62;
+}
+
+.event-box{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:8px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+form{
+    background:white;
+    padding:25px;
+    border-radius:8px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+input, select{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#0a3d62;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1e5fa1;
+}
+
+footer{
+    background:#0a3d62;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>NextGen Leaders Summit 2026</h1>
+<p>Professional Development Event - XYZ College</p>
+</header>
+
+<section>
+<div class="container">
+
+<h2>About the Event</h2>
+<div class="event-box">
+<p>This professional event focuses on leadership, innovation, and career development for college students. Industry experts will share insights on technology, entrepreneurship, and future careers.</p>
+</div>
+
+<h2>Event Details</h2>
+<div class="event-box">
+<p><b>Date:</b> 20 April 2026</p>
+<p><b>Time:</b> 10:00 AM – 4:00 PM</p>
+<p><b>Venue:</b> College Auditorium</p>
+</div>
+
+<h2>Event Schedule</h2>
+<div class="event-box">
+<ul>
+<li>10:00 AM – Opening Ceremony</li>
+<li>11:00 AM – Guest Speaker Session</li>
+<li>1:00 PM – Lunch Break</li>
+<li>2:00 PM – Career Workshop</li>
+<li>4:00 PM – Closing Ceremony</li>
+</ul>
+</div>
+
+<h2>Register for the Event</h2>
+
+<form>
+<label>Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Email</label>
+<input type="email" placeholder="Enter your email" required>
+
+<label>Department</label>
+<input type="text" placeholder="Enter department">
+
+<label>Year</label>
+<select>
+<option>1st Year</option>
+<option>2nd Year</option>
+<option>3rd Year</option>
+<option>Final Year</option>
+</select>
+
+<button type="submit">Register Now</button>
+</form>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 XYZ College | Professional Event</p>
+</footer>
+
+</body>
+</html>
